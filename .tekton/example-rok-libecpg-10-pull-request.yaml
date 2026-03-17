@@ -40,7 +40,7 @@ spec:
     #  value:
     #    - s390x
     #    - ppc64le
-    #- name: ociStorage
+    - name: ociStorage
       value: quay.io/redhat-user-workloads-stage/test-rhtap-10-tenant/example-rok-libecpg:on-pr-{{revision}}
   pipelineRef:
     resolver: git
